@@ -31,7 +31,7 @@
 2. Se falhar: `notebooklm login` manual → login no Chromium → **ENTER no terminal depois da homepage carregar**.
 3. Claude Desktop **fechado e reaberto** — MCP não sobe sem reiniciar.
 4. Teste na conversa: `liste os arquivos da minha pasta Downloads` → precisa listar arquivos reais.
-5. Google Drive (G:) montado e vault acessível: `G:\Meu Drive\Obsidian\Vaults\Meu Segundo Cérebro 2026`. As 3 notas da demo (trio Gottman em `Método dos 5 Elementos/`) abrem sem atraso. **Se o G: não montar, usar o fallback em `docs/notas-demo-fallback/`.**
+5. Vault local acessível: `C:\Users\Jaya\cerebelo-da-jaya`. As 3 notas da demo (trio Gottman em `Método dos 5 Elementos/`) abrem sem atraso. Fallback extra em `docs/notas-demo-fallback/` do projeto.
 6. Notebook de demo no NotebookLM com 1 fonte `ready` e **síntese já salva em Markdown** (fallback).
 7. Áudio NotebookLM **pré-gerado** (nunca gerar ao vivo esperando — 3 a 15 min).
 8. Skill `second-brain-synthesizer` instalada e testada com as 3 frases de gatilho.
@@ -87,7 +87,7 @@ Onde você mais perde conhecimento hoje?
 >
 > Uma nota solta é lembrança. Mas quando você liga uma nota na outra com esses colchetes duplos, algo muda: o pensamento vira navegável. O grafo que o Obsidian desenha não é decoração — é o formato do seu pensamento, visível pela primeira vez."
 
-🎬 **TELA:** vault real ("Meu Segundo Cérebro 2026", 4.600+ notas) → uma nota curta → links internos `[[ ]]` → grafo.
+🎬 **TELA:** vault real ("cerebelo-da-jaya", 18 mil+ notas) → uma nota curta → links internos `[[ ]]` → grafo.
 
 🪄 **DEMO** (Claude lendo o trio Gottman de `Método dos 5 Elementos/`: `Gottman.md` + `Plano de Tratamento para Casais` + `Playbook Prático de Atendimento`):
 
@@ -105,7 +105,7 @@ Leia estas 3 notas e identifique:
 
 > "Nota solta é memória. Nota conectada vira pensamento navegável."
 
-🧯 **FALLBACK:** se o G: não montar ou o vault travar, usar as 3 notas já copiadas em `docs/notas-demo-fallback/`.
+🧯 **FALLBACK:** se o vault travar, usar as 3 notas já copiadas em `docs/notas-demo-fallback/` do projeto.
 
 ⚠️ **CUIDADO DE TELA:** o vault é pessoal de verdade. NÃO listar a pasta raiz nem a `Método dos 5 Elementos/` inteira ao vivo (há títulos íntimos e notas de clientes). Apontar sempre para as 3 notas específicas.
 
@@ -205,7 +205,7 @@ liste os arquivos da minha pasta Downloads
 🪄 **DEMO 2:**
 
 ```text
-leia a nota "Gottman.md" da pasta G:\Meu Drive\Obsidian\Vaults\Meu Segundo Cérebro 2026\Método dos 5 Elementos e me diga o que eu já decidi nela
+leia a nota "Gottman.md" da pasta C:\Users\Jaya\cerebelo-da-jaya\Método dos 5 Elementos e me diga o que eu já decidi nela
 ```
 
 *(nota específica, não a pasta inteira — o vault tem conteúdo pessoal e de clientes que não deve aparecer na tela)*
@@ -293,6 +293,8 @@ Ingira esta fonte na wiki viva:
 
 🎯 **MISSÃO DA SALA:** ver o `index.md` e o `log.md` mudarem ao vivo. Este é o instante em que "segundo cérebro" deixa de ser metáfora e vira sistema.
 
+**Carta na manga (a demo mais forte da aula):** em vez do kit-exemplo, mostrar a biblioteca viva REAL — `C:\Users\Jaya\cerebelo-da-jaya\cerebro\` com seu `index.md` e `log.md` operantes, e o `CLAUDE.md` na raiz do cofre como livro de regras vivo (modelo LLM-wiki do Karpathy). Fala pronta: *"Isso não é slide. É o meu cérebro de verdade, com 18 mil notas, rodando esse exato sistema que acabei de te ensinar."* O kit continua sendo o entregável que o aluno leva.
+
 **Aviso do guardião (1 min, protege o aluno de si mesmo):**
 
 > "Uma regra antes de você sair construindo: **você é o autor; a IA é a bibliotecária.** Não cole texto de IA nas suas notas permanentes — escreva com as suas palavras. Dê à IA uma ala isolada da biblioteca onde ela tem autonomia total, e faça poda regular. Biblioteca sem curadoria não vira segundo cérebro. Vira depósito."
@@ -324,7 +326,7 @@ Ingira esta fonte na wiki viva:
 Use a skill second-brain-synthesizer.
 
 Considere:
-1. esta nota do meu Obsidian: G:\Meu Drive\Obsidian\Vaults\Meu Segundo Cérebro 2026\Método dos 5 Elementos\Gottman.md
+1. esta nota do meu Obsidian: C:\Users\Jaya\cerebelo-da-jaya\Método dos 5 Elementos\Gottman.md
 2. esta síntese do NotebookLM: [síntese do notebook "Aula — Biblioteca Encantada", 743669da]
 
 Entregue:
