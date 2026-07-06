@@ -31,6 +31,9 @@ Thumbs.db
 # Notas pessoais de demo (nao distribuir)
 docs/notas-demo-fallback/
 
+# Claude/task observer local notes
+skill-observations/
+
 # Fora do commit curado (aula publica)
 docs/*
 !docs/roteiro-*.md

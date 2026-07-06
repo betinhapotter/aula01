@@ -58,6 +58,17 @@ bash .synapse/graph/operations/query.sh [vault-path] "natural language query"
 
 Default vault path if not specified: `.synapse/vault/insights`
 
+## Traversal Guardrails
+
+Vaults may contain copied repositories, dependency folders, virtualenvs, and
+build artifacts. Every recursive scan MUST exclude code artifacts by default:
+`node_modules/`, `.git/`, `.venv/`, `site-packages/`, `dist/`, `build/`, and
+generated cache folders.
+
+If an operation accepts a custom vault path, apply the same exclusions before
+counting notes, links, backlinks, or graph health. Code artifacts are not
+knowledge notes and must not influence graph metrics.
+
 ## Outputs
 
 Every operation produces 2 sections:

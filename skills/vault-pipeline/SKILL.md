@@ -14,6 +14,17 @@ argument-hint: "[source-path] [type: claim|enrichment|source]"
 
 Processes a knowledge source through 5 sequential phases, each in isolated context via Ralph Orchestrator. Fully resumable — interrupted sessions pick up from queue state.
 
+## Traversal Guardrails
+
+Personal vaults often contain copied repositories, dependency folders,
+virtualenvs, and build artifacts. Any file discovery or recursive scan in this
+pipeline MUST exclude code artifacts by default: `node_modules/`, `.git/`,
+`.venv/`, `site-packages/`, `dist/`, `build/`, and generated cache folders.
+
+Only process knowledge-bearing source files. Code artifacts may exist inside a
+vault, but they are implementation noise unless the user explicitly names them
+as the source to ingest.
+
 ## Phases
 
 ### Phase 1: Seed
