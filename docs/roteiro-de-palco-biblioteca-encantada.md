@@ -31,7 +31,7 @@
 2. Se falhar: `notebooklm login` manual → login no Chromium → **ENTER no terminal depois da homepage carregar**.
 3. Claude Desktop **fechado e reaberto** — MCP não sobe sem reiniciar.
 4. Teste na conversa: `liste os arquivos da minha pasta Downloads` → precisa listar arquivos reais.
-5. Vault local acessível: `C:\Users\Jaya\cerebelo-da-jaya`. As 3 notas da demo (trio Gottman em `Método dos 5 Elementos/`) abrem sem atraso. Fallback extra em `docs/notas-demo-fallback/` do projeto.
+5. Vault local acessível: `C:\Users\Jaya\cerebelo-da-jaya`. As 3 notas da demo (trio autoral em `Arquitetura Relacional dos 5 Elementos™/`: Fundamentos + Plano de Tratamento + Playbook) abrem sem atraso. Fallback extra em `docs/notas-demo-fallback/` do projeto.
 6. Notebook de demo no NotebookLM com 1 fonte `ready` e **síntese já salva em Markdown** (fallback).
 7. Áudio NotebookLM **pré-gerado** (nunca gerar ao vivo esperando — 3 a 15 min).
 8. Skill `second-brain-synthesizer` instalada e testada com as 3 frases de gatilho.
@@ -89,7 +89,7 @@ Onde você mais perde conhecimento hoje?
 
 🎬 **TELA:** vault real ("cerebelo-da-jaya", 18 mil+ notas) → uma nota curta → links internos `[[ ]]` → grafo.
 
-🪄 **DEMO** (Claude lendo o trio Gottman de `Método dos 5 Elementos/`: `Gottman.md` + `Plano de Tratamento para Casais` + `Playbook Prático de Atendimento`):
+🪄 **DEMO** (Claude lendo o trio autoral de `Arquitetura Relacional dos 5 Elementos™/`: `Fundamentos` + `Plano de Tratamento` + `Playbook de Atendimento` — notas do MEU método, conectadas por wikilinks):
 
 ```text
 Leia estas 3 notas e identifique:
@@ -205,7 +205,7 @@ liste os arquivos da minha pasta Downloads
 🪄 **DEMO 2:**
 
 ```text
-leia a nota "Gottman.md" da pasta C:\Users\Jaya\cerebelo-da-jaya\Método dos 5 Elementos e me diga o que eu já decidi nela
+leia a nota "Fundamentos da Arquitetura Relacional dos 5 Elementos.md" da pasta C:\Users\Jaya\cerebelo-da-jaya\Arquitetura Relacional dos 5 Elementos™ e me diga o que eu já decidi nela
 ```
 
 *(nota específica, não a pasta inteira — o vault tem conteúdo pessoal e de clientes que não deve aparecer na tela)*
@@ -326,7 +326,7 @@ Ingira esta fonte na wiki viva:
 Use a skill second-brain-synthesizer.
 
 Considere:
-1. esta nota do meu Obsidian: C:\Users\Jaya\cerebelo-da-jaya\Método dos 5 Elementos\Gottman.md
+1. esta nota do meu Obsidian: C:\Users\Jaya\cerebelo-da-jaya\Arquitetura Relacional dos 5 Elementos™\Fundamentos da Arquitetura Relacional dos 5 Elementos.md
 2. esta síntese do NotebookLM: [síntese do notebook "Aula — Biblioteca Encantada", 743669da]
 
 Entregue:
