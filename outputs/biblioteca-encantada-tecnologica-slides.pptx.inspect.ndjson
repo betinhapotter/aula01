@@ -1,0 +1,237 @@
+{"kind":"deck","id":"pr/gmkfdg","name":"Deck"}
+{"kind":"layout","layoutId":"76d82377-ea3d-496e-90e3-1c6d1759d987","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"62d98ebc-d968-4bd0-8cfa-532895d8b248","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/uois2m","slide":1,"title":"Aula lendaria sobre segundos cerebros com IA","textShapes":9}
+{"kind":"shape","id":"sh/dg7adsji","slide":1,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/6tovahoz","slide":1,"bbox":[0,0,1280,10]}
+{"kind":"textbox","id":"sh/vahoza1g","slide":1,"text":"Aula lendaria sobre segundos cerebros com IA","textPreview":"Aula lendaria sobre segundos cerebros com IA","textChars":44,"textLines":1,"bbox":[72,76,640,32]}
+{"kind":"textbox","id":"sh/onyd0z61","slide":1,"text":"Biblioteca Encantada Tecnologica","textPreview":"Biblioteca Encantada Tecnologica","textChars":32,"textLines":1,"bbox":[72,154,760,176]}
+{"kind":"textbox","id":"sh/d8v6psfi","slide":1,"text":"Como fazer Obsidian, NotebookLM, Claude, MCP e Skills conversarem sem friccao.","textPreview":"Como fazer Obsidian, NotebookLM, Claude, MCP e Skills conversarem sem friccao.","textChars":78,"textLines":1,"bbox":[76,368,690,96]}
+{"kind":"shape","id":"sh/6hcrmhk3","slide":1,"bbox":[848,132,306,396]}
+{"kind":"textbox","id":"sh/z25kb6xk","slide":1,"text":"Obsidian","textPreview":"Obsidian","textChars":8,"textLines":1,"bbox":[894,185,220,34]}
+{"kind":"textbox","id":"sh/oj2t83it","slide":1,"text":"NotebookLM","textPreview":"NotebookLM","textChars":10,"textLines":1,"bbox":[894,255,220,34]}
+{"kind":"textbox","id":"sh/d4vmtwra","slide":1,"text":"Claude","textPreview":"Claude","textChars":6,"textLines":1,"bbox":[894,325,220,34]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":1,"text":"Skills","textPreview":"Skills","textChars":6,"textLines":1,"bbox":[894,395,220,34]}
+{"kind":"textbox","id":"sh/sji5snel","slide":1,"text":"Uma biblioteca viva para memoria, fonte e acao.","textPreview":"Uma biblioteca viva para memoria, fonte e acao.","textChars":47,"textLines":1,"bbox":[72,614,840,34]}
+{"kind":"textbox","id":"sh/3ylc7u54","slide":1,"text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/uois2m","slide":1,"text":""}
+{"kind":"slide","id":"sl/1dgo2k","slide":2,"title":"O problema nao e falta de ferramenta","textShapes":4}
+{"kind":"shape","id":"sh/a5gbq1or","slide":2,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":2,"bbox":[0,0,1280,10]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":2,"text":"O problema nao e falta de ferramenta","textPreview":"O problema nao e falta de ferramenta","textChars":36,"textLines":1,"bbox":[72,72,940,48]}
+{"kind":"shape","id":"sh/3ylc7u54","slide":2,"bbox":[126,202,1028,260]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":2,"text":"Seu conhecimento nao esta perdido. Ele esta trancado em salas que ainda nao conversam.","textPreview":"Seu conhecimento nao esta perdido. Ele esta trancado em salas que ainda nao conversam.","textChars":86,"textLines":1,"bbox":[174,252,930,134]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":2,"text":"Hoje a aula abre essas portas em ordem.","textPreview":"Hoje a aula abre essas portas em ordem.","textChars":39,"textLines":1,"bbox":[174,410,930,34]}
+{"kind":"textbox","id":"sh/sji5snel","slide":2,"text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/1dgo2k","slide":2,"text":""}
+{"kind":"slide","id":"sl/f081ju","slide":3,"title":"As seis salas viram um indice mental","textShapes":21}
+{"kind":"shape","id":"sh/2lszqtcj","slide":3,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/d8bat47y","slide":3,"bbox":[0,0,1280,10]}
+{"kind":"textbox","id":"sh/knih4byh","slide":3,"text":"As seis salas viram um indice mental","textPreview":"As seis salas viram um indice mental","textChars":36,"textLines":1,"bbox":[72,68,900,54]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":3,"text":"Cada ferramenta ganha uma imagem, uma funcao e uma missao pratica.","textPreview":"Cada ferramenta ganha uma imagem, uma funcao e uma missao pratica.","textChars":66,"textLines":1,"bbox":[76,136,920,34]}
+{"kind":"shape","id":"sh/29gr2p8n","slide":3,"bbox":[72,222,500,88]}
+{"kind":"textbox","id":"sh/d0z61032","slide":3,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[96,240,44,44]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":3,"text":"Grimorio Vivo","textPreview":"Grimorio Vivo","textChars":13,"textLines":1,"bbox":[158,239,360,28]}
+{"kind":"textbox","id":"sh/vixczed8","slide":3,"text":"Obsidian guarda memoria","textPreview":"Obsidian guarda memoria","textChars":23,"textLines":1,"bbox":[158,272,380,22]}
+{"kind":"shape","id":"sh/2x4nap4r","slide":3,"bbox":[632,222,500,88]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":3,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[656,240,44,44]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":3,"text":"Torre Das Fontes","textPreview":"Torre Das Fontes","textChars":16,"textLines":1,"bbox":[718,239,360,28]}
+{"kind":"textbox","id":"sh/yd0z6103","slide":3,"text":"NotebookLM ancora evidencia","textPreview":"NotebookLM ancora evidencia","textChars":27,"textLines":1,"bbox":[718,272,380,22]}
+{"kind":"shape","id":"sh/rytsvu9k","slide":3,"bbox":[72,342,500,88]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":3,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[96,360,44,44]}
+{"kind":"textbox","id":"sh/9s36hcrm","slide":3,"text":"Mesa De Estrategia","textPreview":"Mesa De Estrategia","textChars":18,"textLines":1,"bbox":[158,359,360,28]}
+{"kind":"textbox","id":"sh/y1kre1w7","slide":3,"text":"Claude transforma contexto em decisao","textPreview":"Claude transforma contexto em decisao","textChars":37,"textLines":1,"bbox":[158,392,380,22]}
+{"kind":"shape","id":"sh/rmhk3q5o","slide":3,"bbox":[632,342,500,88]}
+{"kind":"textbox","id":"sh/g3ex0nux","slide":3,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[656,360,44,44]}
+{"kind":"textbox","id":"sh/5o7qpg3e","slide":3,"text":"Porta Secreta","textPreview":"Porta Secreta","textChars":13,"textLines":1,"bbox":[718,359,360,28]}
+{"kind":"textbox","id":"sh/p0bi9s36","slide":3,"text":"MCP abre arquivos reais","textPreview":"MCP abre arquivos reais","textChars":23,"textLines":1,"bbox":[718,392,380,22]}
+{"kind":"shape","id":"sh/0fepkzup","slide":3,"bbox":[72,462,500,88]}
+{"kind":"textbox","id":"sh/bulwval8","slide":3,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[96,480,44,44]}
+{"kind":"textbox","id":"sh/i9s36hcr","slide":3,"text":"Camara Dos Feiticos","textPreview":"Camara Dos Feiticos","textChars":19,"textLines":1,"bbox":[158,479,360,28]}
+{"kind":"textbox","id":"sh/tovahoza","slide":3,"text":"Skills tornam o ritual repetivel","textPreview":"Skills tornam o ritual repetivel","textChars":32,"textLines":1,"bbox":[158,512,380,22]}
+{"kind":"shape","id":"sh/032lszqt","slide":3,"bbox":[632,462,500,88]}
+{"kind":"textbox","id":"sh/bi9s36hc","slide":3,"text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[656,480,44,44]}
+{"kind":"textbox","id":"sh/ixczed8v","slide":3,"text":"Biblioteca Viva","textPreview":"Biblioteca Viva","textChars":15,"textLines":1,"bbox":[718,479,360,28]}
+{"kind":"textbox","id":"sh/tcj6tova","slide":3,"text":"LLM Wiki faz o conhecimento compor","textPreview":"LLM Wiki faz o conhecimento compor","textChars":34,"textLines":1,"bbox":[718,512,380,22]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":3,"text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/f081ju","slide":3,"text":""}
+{"kind":"slide","id":"sl/s6lbqa","slide":4,"title":"Sala 1","textShapes":9}
+{"kind":"shape","id":"sh/9knih4by","slide":4,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/2t83itgf","slide":4,"bbox":[0,0,1280,10]}
+{"kind":"shape","id":"sh/re1w7mp0","slide":4,"bbox":[72,72,180,36]}
+{"kind":"textbox","id":"sh/kb6xkf6d","slide":4,"text":"Sala 1","textPreview":"Sala 1","textChars":6,"textLines":1,"bbox":[88,80,148,22]}
+{"kind":"textbox","id":"sh/9w3m94fu","slide":4,"text":"O Grimorio Vivo guarda memoria navegavel","textPreview":"O Grimorio Vivo guarda memoria navegavel","textChars":40,"textLines":1,"bbox":[72,134,760,92]}
+{"kind":"textbox","id":"sh/25kb6xkf","slide":4,"text":"Obsidian transforma notas em Markdown conectavel: rastros, decisoes, links e mapas do pensamento.","textPreview":"Obsidian transforma notas em Markdown conectavel: rastros, decisoes, links e mapas do pensamento.","textChars":97,"textLines":1,"bbox":[76,260,700,84]}
+{"kind":"shape","id":"sh/rqd4vmtw","slide":4,"bbox":[72,424,760,150]}
+{"kind":"textbox","id":"sh/kjm1cfa9","slide":4,"text":"Prove que saiu da sala","textPreview":"Prove que saiu da sala","textChars":22,"textLines":1,"bbox":[108,462,420,28]}
+{"kind":"textbox","id":"sh/94fu18jq","slide":4,"text":"Pegue tres notas e encontre decisoes, perguntas abertas e uma conexao nova.","textPreview":"Pegue tres notas e encontre decisoes, perguntas abertas e uma conexao nova.","textChars":75,"textLines":1,"bbox":[108,504,660,58]}
+{"kind":"shape","id":"sh/1orytsvu","slide":4,"bbox":[898,126,260,380]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":4,"text":"Funcao mental","textPreview":"Funcao mental","textChars":13,"textLines":1,"bbox":[938,178,190,28]}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":4,"text":"Obsidian","textPreview":"Obsidian","textChars":8,"textLines":1,"bbox":[944,236,170,34]}
+{"kind":"textbox","id":"sh/u18jqh0f","slide":4,"text":"Memoria que pode ser lida por humanos e por IA.","textPreview":"Memoria que pode ser lida por humanos e por IA.","textChars":47,"textLines":1,"bbox":[928,302,210,76]}
+{"kind":"textbox","id":"sh/1032lszq","slide":4,"text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/s6lbqa","slide":4,"text":""}
+{"kind":"slide","id":"sl/qrxbbs","slide":5,"title":"Sala 2","textShapes":9}
+{"kind":"shape","id":"sh/032lszqt","slide":5,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/bi9s36hc","slide":5,"bbox":[0,0,1280,10]}
+{"kind":"shape","id":"sh/ixczed8v","slide":5,"bbox":[72,72,180,36]}
+{"kind":"textbox","id":"sh/p0bi9s36","slide":5,"text":"Sala 2","textPreview":"Sala 2","textChars":6,"textLines":1,"bbox":[88,80,148,22]}
+{"kind":"textbox","id":"sh/0fepkzup","slide":5,"text":"A Torre Das Fontes protege contra fantasia","textPreview":"A Torre Das Fontes protege contra fantasia","textChars":42,"textLines":1,"bbox":[72,134,760,92]}
+{"kind":"textbox","id":"sh/bulwval8","slide":5,"text":"NotebookLM age como bibliotecario: responde a partir das fontes que voce entregou e ajuda a checar lastro.","textPreview":"NotebookLM age como bibliotecario: responde a partir das fontes que voce entregou e ajuda a checar lastro.","textChars":106,"textLines":1,"bbox":[76,260,700,84]}
+{"kind":"shape","id":"sh/i9s36hcr","slide":5,"bbox":[72,424,760,150]}
+{"kind":"textbox","id":"sh/t47y1kre","slide":5,"text":"Prove que saiu da sala","textPreview":"Prove que saiu da sala","textChars":22,"textLines":1,"bbox":[108,462,420,28]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":5,"text":"Faca o Bibliotecario responder uma pergunta usando so as fontes carregadas.","textPreview":"Faca o Bibliotecario responder uma pergunta usando so as fontes carregadas.","textChars":75,"textLines":1,"bbox":[108,504,660,58]}
+{"kind":"shape","id":"sh/a5gbq1or","slide":5,"bbox":[898,126,260,380]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":5,"text":"Funcao mental","textPreview":"Funcao mental","textChars":13,"textLines":1,"bbox":[938,178,190,28]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":5,"text":"NotebookLM","textPreview":"NotebookLM","textChars":10,"textLines":1,"bbox":[920,236,220,34]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":5,"text":"Ancora de evidencia antes da estrategia.","textPreview":"Ancora de evidencia antes da estrategia.","textChars":40,"textLines":1,"bbox":[928,302,210,76]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":5,"text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/qrxbbs","slide":5,"text":""}
+{"kind":"slide","id":"sl/m8slac","slide":6,"title":"Sala 3","textShapes":9}
+{"kind":"shape","id":"sh/sfil0rqd","slide":6,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/zupwb2hw","slide":6,"bbox":[0,0,1280,10]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":6,"bbox":[72,72,180,36]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":6,"text":"Sala 3","textPreview":"Sala 3","textChars":6,"textLines":1,"bbox":[88,80,148,22]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":6,"text":"A Mesa De Estrategia cruza memoria e evidencia","textPreview":"A Mesa De Estrategia cruza memoria e evidencia","textChars":46,"textLines":1,"bbox":[72,134,760,92]}
+{"kind":"textbox","id":"sh/z61032ls","slide":6,"text":"Claude recebe nota, fonte, objetivo e criterio. O trabalho dele e transformar contexto em decisao.","textPreview":"Claude recebe nota, fonte, objetivo e criterio. O trabalho dele e transformar contexto em decisao.","textChars":98,"textLines":1,"bbox":[76,260,700,84]}
+{"kind":"shape","id":"sh/al87ed8b","slide":6,"bbox":[72,424,760,150]}
+{"kind":"textbox","id":"sh/hk3q5o7q","slide":6,"text":"Prove que saiu da sala","textPreview":"Prove que saiu da sala","textChars":22,"textLines":1,"bbox":[108,462,420,28]}
+{"kind":"textbox","id":"sh/oza1gvy9","slide":6,"text":"Entregue nota + sintese e peca tese, lacunas, riscos e proxima acao.","textPreview":"Entregue nota + sintese e peca tese, lacunas, riscos e proxima acao.","textChars":68,"textLines":1,"bbox":[108,504,660,58]}
+{"kind":"shape","id":"sh/29gr2p8n","slide":6,"bbox":[898,126,260,380]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":6,"text":"Funcao mental","textPreview":"Funcao mental","textChars":13,"textLines":1,"bbox":[938,178,190,28]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":6,"text":"Claude","textPreview":"Claude","textChars":6,"textLines":1,"bbox":[944,236,170,34]}
+{"kind":"textbox","id":"sh/d0z61032","slide":6,"text":"O mago estrategista nao e a biblioteca; ele atravessa a biblioteca com voce.","textPreview":"O mago estrategista nao e a biblioteca; ele atravessa a biblioteca com voce.","textChars":76,"textLines":1,"bbox":[922,294,222,116]}
+{"kind":"textbox","id":"sh/2lszqtcj","slide":6,"text":"06","textPreview":"06","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/m8slac","slide":6,"text":""}
+{"kind":"slide","id":"sl/f4zwed","slide":7,"title":"Sala 4","textShapes":9}
+{"kind":"shape","id":"sh/at47y1kr","slide":7,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/lkjm1cfa","slide":7,"bbox":[0,0,1280,10]}
+{"kind":"shape","id":"sh/szqtcj6t","slide":7,"bbox":[72,72,180,36]}
+{"kind":"textbox","id":"sh/32lszqtc","slide":7,"text":"Sala 4","textPreview":"Sala 4","textChars":6,"textLines":1,"bbox":[88,80,148,22]}
+{"kind":"textbox","id":"sh/ahoza1gv","slide":7,"text":"A Porta Secreta abre arquivos reais","textPreview":"A Porta Secreta abre arquivos reais","textChars":35,"textLines":1,"bbox":[72,134,760,92]}
+{"kind":"textbox","id":"sh/l87ed8ba","slide":7,"text":"MCP e Desktop Commander mudam o jogo: Claude deixa de depender de copia e cola e passa a acessar contexto local com permissao.","textPreview":"MCP e Desktop Commander mudam o jogo: Claude deixa de depender de copia e cola e passa a acessar contexto local com permissao.","textChars":126,"textLines":1,"bbox":[76,260,700,84]}
+{"kind":"shape","id":"sh/sneloj2t","slide":7,"bbox":[72,424,760,150]}
+{"kind":"textbox","id":"sh/3q5o7qpg","slide":7,"text":"Prove que saiu da sala","textPreview":"Prove que saiu da sala","textChars":22,"textLines":1,"bbox":[108,462,420,28]}
+{"kind":"textbox","id":"sh/e9cvixcz","slide":7,"text":"Peca: liste os arquivos da minha pasta Downloads. Depois leia uma pasta do vault.","textPreview":"Peca: liste os arquivos da minha pasta Downloads. Depois leia uma pasta do vault.","textChars":81,"textLines":1,"bbox":[108,504,660,58]}
+{"kind":"shape","id":"sh/87ed8bat","slide":7,"bbox":[898,126,260,380]}
+{"kind":"textbox","id":"sh/xs72x4na","slide":7,"text":"Funcao mental","textPreview":"Funcao mental","textChars":13,"textLines":1,"bbox":[938,178,190,28]}
+{"kind":"textbox","id":"sh/q1orytsv","slide":7,"text":"MCP","textPreview":"MCP","textChars":3,"textLines":1,"bbox":[956,236,146,34]}
+{"kind":"textbox","id":"sh/fmlkjm1c","slide":7,"text":"Ponto de falha ao vivo: tenha screenshots e arquivos fallback.","textPreview":"Ponto de falha ao vivo: tenha screenshots e arquivos fallback.","textChars":62,"textLines":1,"bbox":[928,300,210,92]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":7,"text":"07","textPreview":"07","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/f4zwed","slide":7,"text":""}
+{"kind":"slide","id":"sl/hjl1r6","slide":8,"title":"Sala 5","textShapes":9}
+{"kind":"shape","id":"sh/donyd0z6","slide":8,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/2x4nap4r","slide":8,"bbox":[0,0,1280,10]}
+{"kind":"shape","id":"sh/vixczed8","slide":8,"bbox":[72,72,180,36]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":8,"text":"Sala 5","textPreview":"Sala 5","textChars":6,"textLines":1,"bbox":[88,80,148,22]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":8,"text":"A Camara Dos Feiticos registra o ritual","textPreview":"A Camara Dos Feiticos registra o ritual","textChars":39,"textLines":1,"bbox":[72,134,760,92]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":8,"text":"Prompt e pedido. Skill e protocolo: quando usar, como agir, que saida gerar e quais criterios cumprir.","textPreview":"Prompt e pedido. Skill e protocolo: quando usar, como agir, que saida gerar e quais criterios cumprir.","textChars":102,"textLines":1,"bbox":[76,260,700,84]}
+{"kind":"shape","id":"sh/val87ed8","slide":8,"bbox":[72,424,760,150]}
+{"kind":"textbox","id":"sh/knih4byh","slide":8,"text":"Prove que saiu da sala","textPreview":"Prove que saiu da sala","textChars":22,"textLines":1,"bbox":[108,462,420,28]}
+{"kind":"textbox","id":"sh/d8bat47y","slide":8,"text":"Transforme um prompt que funcionou em uma skill com description, processo e criterios.","textPreview":"Transforme um prompt que funcionou em uma skill com description, processo e criterios.","textChars":86,"textLines":1,"bbox":[108,504,660,58]}
+{"kind":"shape","id":"sh/pkzupwb2","slide":8,"bbox":[898,126,260,380]}
+{"kind":"textbox","id":"sh/0z61032l","slide":8,"text":"Funcao mental","textPreview":"Funcao mental","textChars":13,"textLines":1,"bbox":[938,178,190,28]}
+{"kind":"textbox","id":"sh/7ed8bat4","slide":8,"text":"Skills","textPreview":"Skills","textChars":6,"textLines":1,"bbox":[944,236,170,34]}
+{"kind":"textbox","id":"sh/itgfmlkj","slide":8,"text":"A description e o gatilho do feitico.","textPreview":"A description e o gatilho do feitico.","textChars":37,"textLines":1,"bbox":[928,302,210,76]}
+{"kind":"textbox","id":"sh/p8nqxs72","slide":8,"text":"08","textPreview":"08","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/hjl1r6","slide":8,"text":""}
+{"kind":"slide","id":"sl/fuosso","slide":9,"title":"Sala 6","textShapes":9}
+{"kind":"shape","id":"sh/xkf6dcbu","slide":9,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/mtwra5gb","slide":9,"bbox":[0,0,1280,10]}
+{"kind":"shape","id":"sh/fepkzupw","slide":9,"bbox":[72,72,180,36]}
+{"kind":"textbox","id":"sh/4r65wjud","slide":9,"text":"Sala 6","textPreview":"Sala 6","textChars":6,"textLines":1,"bbox":[88,80,148,22]}
+{"kind":"textbox","id":"sh/xc3ylc7u","slide":9,"text":"A Biblioteca Viva faz o conhecimento compor","textPreview":"A Biblioteca Viva faz o conhecimento compor","textChars":43,"textLines":1,"bbox":[72,134,760,92]}
+{"kind":"textbox","id":"sh/mlkjm1cf","slide":9,"text":"LLM Wiki cria uma camada persistente entre fontes brutas e respostas. O conhecimento deixa de ser redescoberto a cada pergunta.","textPreview":"LLM Wiki cria uma camada persistente entre fontes brutas e respostas. O conhecimento deixa de ser redescoberto a cada pergunta.","textChars":127,"textLines":1,"bbox":[76,260,700,84]}
+{"kind":"shape","id":"sh/f6dcbulw","slide":9,"bbox":[72,424,760,150]}
+{"kind":"textbox","id":"sh/4fu18jqh","slide":9,"text":"Prove que saiu da sala","textPreview":"Prove que saiu da sala","textChars":22,"textLines":1,"bbox":[108,462,420,28]}
+{"kind":"textbox","id":"sh/x0nuxc3y","slide":9,"text":"Ingira uma fonte: crie pagina, atualize index.md e registre no log.md.","textPreview":"Ingira uma fonte: crie pagina, atualize index.md e registre no log.md.","textChars":70,"textLines":1,"bbox":[108,504,660,58]}
+{"kind":"shape","id":"sh/lkjm1cfa","slide":9,"bbox":[898,126,260,380]}
+{"kind":"textbox","id":"sh/szqtcj6t","slide":9,"text":"Funcao mental","textPreview":"Funcao mental","textChars":13,"textLines":1,"bbox":[938,178,190,28]}
+{"kind":"textbox","id":"sh/3ex0nuxc","slide":9,"text":"LLM Wiki","textPreview":"LLM Wiki","textChars":8,"textLines":1,"bbox":[932,236,194,34]}
+{"kind":"textbox","id":"sh/at47y1kr","slide":9,"text":"A wiki e o artefato cumulativo. Obsidian e a IDE.","textPreview":"A wiki e o artefato cumulativo. Obsidian e a IDE.","textChars":49,"textLines":1,"bbox":[928,302,210,88]}
+{"kind":"textbox","id":"sh/l87ed8ba","slide":9,"text":"09","textPreview":"09","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/fuosso","slide":9,"text":""}
+{"kind":"slide","id":"sl/q93mxs","slide":10,"title":"RAG responde. Wiki Viva acumula.","textShapes":8}
+{"kind":"shape","id":"sh/3ylc7u54","slide":10,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/sji5snel","slide":10,"bbox":[0,0,1280,10]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":10,"text":"RAG responde. Wiki Viva acumula.","textPreview":"RAG responde. Wiki Viva acumula.","textChars":32,"textLines":1,"bbox":[72,70,900,54]}
+{"kind":"textbox","id":"sh/a5gbq1or","slide":10,"text":"Essa e a virada conceitual que amarra a aula inteira.","textPreview":"Essa e a virada conceitual que amarra a aula inteira.","textChars":53,"textLines":1,"bbox":[76,132,820,32]}
+{"kind":"shape","id":"sh/3m94fu18","slide":10,"bbox":[96,222,484,278]}
+{"kind":"shape","id":"sh/s72x4nap","slide":10,"bbox":[700,222,484,278]}
+{"kind":"textbox","id":"sh/lszqtcj6","slide":10,"text":"RAG comum","textPreview":"RAG comum","textChars":9,"textLines":1,"bbox":[132,262,380,36]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":10,"text":"Busca trechos relevantes na hora da pergunta.\nCada consulta remonta o quebra-cabeca.\nA resposta tende a sumir no historico.","textPreview":"Busca trechos relevantes na hora da pergunta. | Cada consulta remonta o quebra-cabeca. | A resposta tende a sumir no historico.","textChars":123,"textLines":3,"bbox":[132,326,388,118]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":10,"text":"Wiki Viva","textPreview":"Wiki Viva","textChars":9,"textLines":1,"bbox":[736,262,380,36]}
+{"kind":"textbox","id":"sh/re1w7mp0","slide":10,"text":"Compila entendimento em Markdown.\nAtualiza conexoes, contradicoes e indice.\nBoas respostas voltam para a base.","textPreview":"Compila entendimento em Markdown. | Atualiza conexoes, contradicoes e indice. | Boas respostas voltam para a base.","textChars":110,"textLines":3,"bbox":[736,326,388,118]}
+{"kind":"textbox","id":"sh/2t83itgf","slide":10,"text":"A biblioteca deixa de responder apenas hoje e passa a ficar mais inteligente amanha.","textPreview":"A biblioteca deixa de responder apenas hoje e passa a ficar mais inteligente amanha.","textChars":84,"textLines":1,"bbox":[166,584,948,38]}
+{"kind":"textbox","id":"sh/9knih4by","slide":10,"text":"10","textPreview":"10","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/q93mxs","slide":10,"text":""}
+{"kind":"slide","id":"sl/qfwoh1","slide":11,"title":"A demo final precisa provar o sistema inteiro","textShapes":15}
+{"kind":"shape","id":"sh/4nap4r65","slide":11,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/b2hwfyxo","slide":11,"bbox":[0,0,1280,10]}
+{"kind":"textbox","id":"sh/mhk3q5o7","slide":11,"text":"A demo final precisa provar o sistema inteiro","textPreview":"A demo final precisa provar o sistema inteiro","textChars":45,"textLines":1,"bbox":[72,70,980,54]}
+{"kind":"textbox","id":"sh/twra5gbq","slide":11,"text":"A sequencia deve parecer inevitavel: memoria, fonte, raciocinio, porta, feitico e registro.","textPreview":"A sequencia deve parecer inevitavel: memoria, fonte, raciocinio, porta, feitico e registro.","textChars":91,"textLines":1,"bbox":[76,132,1000,32]}
+{"kind":"shape","id":"sh/4byhgn29","slide":11,"bbox":[96,210,500,78]}
+{"kind":"textbox","id":"sh/bq1oryts","slide":11,"text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[120,229,36,32]}
+{"kind":"textbox","id":"sh/m58z25kb","slide":11,"text":"Abrir uma nota curta do Obsidian","textPreview":"Abrir uma nota curta do Obsidian","textChars":32,"textLines":1,"bbox":[178,232,380,28]}
+{"kind":"shape","id":"sh/tsvu9kni","slide":11,"bbox":[656,210,500,78]}
+{"kind":"textbox","id":"sh/47y1kre1","slide":11,"text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[680,229,36,32]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":11,"text":"Mostrar uma sintese ancorada do NotebookLM","textPreview":"Mostrar uma sintese ancorada do NotebookLM","textChars":42,"textLines":1,"bbox":[738,232,380,28]}
+{"kind":"shape","id":"sh/3ylc7u54","slide":11,"bbox":[96,328,500,78]}
+{"kind":"textbox","id":"sh/sji5snel","slide":11,"text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[120,347,36,32]}
+{"kind":"textbox","id":"sh/h4byhgn2","slide":11,"text":"Claude separa decisoes, lacunas e proxima acao","textPreview":"Claude separa decisoes, lacunas e proxima acao","textChars":46,"textLines":1,"bbox":[178,350,380,28]}
+{"kind":"shape","id":"sh/a5gbq1or","slide":11,"bbox":[656,328,500,78]}
+{"kind":"textbox","id":"sh/3m94fu18","slide":11,"text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[680,347,36,32]}
+{"kind":"textbox","id":"sh/s72x4nap","slide":11,"text":"Ativar second-brain-synthesizer","textPreview":"Ativar second-brain-synthesizer","textChars":31,"textLines":1,"bbox":[738,350,380,28]}
+{"kind":"shape","id":"sh/lszqtcj6","slide":11,"bbox":[96,446,500,78]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":11,"text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[120,465,36,32]}
+{"kind":"textbox","id":"sh/zidonyd0","slide":11,"text":"Salvar pagina na wiki viva","textPreview":"Salvar pagina na wiki viva","textChars":26,"textLines":1,"bbox":[178,468,380,28]}
+{"kind":"shape","id":"sh/val87ed8","slide":11,"bbox":[656,446,500,78]}
+{"kind":"textbox","id":"sh/6psfil0r","slide":11,"text":"6","textPreview":"6","textChars":1,"textLines":1,"bbox":[680,465,36,32]}
+{"kind":"textbox","id":"sh/dcbulwva","slide":11,"text":"Atualizar index.md e log.md","textPreview":"Atualizar index.md e log.md","textChars":27,"textLines":1,"bbox":[738,468,380,28]}
+{"kind":"textbox","id":"sh/kre1w7mp","slide":11,"text":"11","textPreview":"11","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/qfwoh1","slide":11,"text":""}
+{"kind":"slide","id":"sl/n1fulz","slide":12,"title":"O kit transforma inspiracao em segunda-feira","textShapes":12}
+{"kind":"shape","id":"sh/orytsvu9","slide":12,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/z61032ls","slide":12,"bbox":[0,0,1280,10]}
+{"kind":"textbox","id":"sh/al87ed8b","slide":12,"text":"O kit transforma inspiracao em segunda-feira","textPreview":"O kit transforma inspiracao em segunda-feira","textChars":44,"textLines":1,"bbox":[72,70,960,54]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":12,"text":"A pessoa sai com um esqueleto replicavel, nao apenas com uma memoria boa da aula.","textPreview":"A pessoa sai com um esqueleto replicavel, nao apenas com uma memoria boa da aula.","textChars":81,"textLines":1,"bbox":[76,132,980,32]}
+{"kind":"shape","id":"sh/sfil0rqd","slide":12,"bbox":[100,226,298,58]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":12,"text":"sources/","textPreview":"sources/","textChars":8,"textLines":1,"bbox":[118,244,262,22]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":12,"bbox":[460,226,298,58]}
+{"kind":"textbox","id":"sh/hwfyxobm","slide":12,"text":"wiki/","textPreview":"wiki/","textChars":5,"textLines":1,"bbox":[478,244,262,22]}
+{"kind":"shape","id":"sh/obm58z25","slide":12,"bbox":[820,226,298,58]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":12,"text":"wiki/index.md","textPreview":"wiki/index.md","textChars":13,"textLines":1,"bbox":[838,244,262,22]}
+{"kind":"shape","id":"sh/7mp0bi9s","slide":12,"bbox":[100,322,298,58]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":12,"text":"wiki/log.md","textPreview":"wiki/log.md","textChars":11,"textLines":1,"bbox":[118,340,262,22]}
+{"kind":"shape","id":"sh/psfil0rq","slide":12,"bbox":[460,322,298,58]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":12,"text":"AGENTS.md ou CLAUDE.md","textPreview":"AGENTS.md ou CLAUDE.md","textChars":22,"textLines":1,"bbox":[478,340,262,22]}
+{"kind":"shape","id":"sh/7adsji5s","slide":12,"bbox":[820,322,298,58]}
+{"kind":"textbox","id":"sh/wval87ed","slide":12,"text":"skill second-brain","textPreview":"skill second-brain","textChars":18,"textLines":1,"bbox":[838,340,262,22]}
+{"kind":"shape","id":"sh/pg3ex0nu","slide":12,"bbox":[100,418,298,58]}
+{"kind":"textbox","id":"sh/eloj2t83","slide":12,"text":"prompts/01-ingest.md","textPreview":"prompts/01-ingest.md","textChars":20,"textLines":1,"bbox":[118,436,262,22]}
+{"kind":"shape","id":"sh/36hcrmhk","slide":12,"bbox":[460,418,298,58]}
+{"kind":"textbox","id":"sh/zupwb2hw","slide":12,"text":"prompts/02-query.md","textPreview":"prompts/02-query.md","textChars":19,"textLines":1,"bbox":[478,436,262,22]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":12,"bbox":[820,418,298,58]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":12,"text":"prompts/03-lint.md","textPreview":"prompts/03-lint.md","textChars":18,"textLines":1,"bbox":[838,436,262,22]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":12,"text":"12","textPreview":"12","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/n1fulz","slide":12,"text":""}
+{"kind":"slide","id":"sl/bbmssa","slide":13,"title":"Juramento do Bibliotecario","textShapes":4}
+{"kind":"shape","id":"sh/qd4vmtwr","slide":13,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/x4nap4r6","slide":13,"bbox":[0,0,1280,10]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":13,"text":"Juramento do Bibliotecario","textPreview":"Juramento do Bibliotecario","textChars":26,"textLines":1,"bbox":[72,72,820,54]}
+{"kind":"shape","id":"sh/fa9w3m94","slide":13,"bbox":[130,178,1020,370]}
+{"kind":"textbox","id":"sh/qpg3ex0n","slide":13,"text":"Eu capturo no Obsidian.\nEu ancoro no NotebookLM.\nEu penso com Claude.\nEu conecto com MCP.\nEu repito com Skills.\nEu mantenho vivo com uma wiki.","textPreview":"Eu capturo no Obsidian. | Eu ancoro no NotebookLM. | Eu penso com Claude. | Eu conecto com MCP. | Eu repito com Skills. | Eu mantenho viv...","textChars":142,"textLines":6,"bbox":[190,226,900,230]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":13,"text":"Aula inesquecivel e a que a pessoa consegue recontar e reexecutar.","textPreview":"Aula inesquecivel e a que a pessoa consegue recontar e reexecutar.","textChars":66,"textLines":1,"bbox":[174,592,930,34]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":13,"text":"13","textPreview":"13","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/bbmssa","slide":13,"text":""}
+{"kind":"slide","id":"sl/tftqxl","slide":14,"title":"A primeira biblioteca viva nasce pequena","textShapes":6}
+{"kind":"shape","id":"sh/18jqh0fe","slide":14,"bbox":[0,0,1280,720]}
+{"kind":"shape","id":"sh/qh0fepkz","slide":14,"bbox":[0,0,1280,10]}
+{"kind":"textbox","id":"sh/j2t83itg","slide":14,"text":"A primeira biblioteca viva nasce pequena","textPreview":"A primeira biblioteca viva nasce pequena","textChars":40,"textLines":1,"bbox":[72,72,900,54]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":14,"text":"Nao comece por migrar a vida inteira. Comece por uma nota, uma fonte, uma skill e um log.","textPreview":"Nao comece por migrar a vida inteira. Comece por uma nota, uma fonte, uma skill e um log.","textChars":89,"textLines":1,"bbox":[76,136,1000,34]}
+{"kind":"shape","id":"sh/1w7mp0bi","slide":14,"bbox":[108,252,1064,138]}
+{"kind":"textbox","id":"sh/q5o7qpg3","slide":14,"text":"Missao final","textPreview":"Missao final","textChars":12,"textLines":1,"bbox":[144,282,260,28]}
+{"kind":"textbox","id":"sh/jqh0fepk","slide":14,"text":"Escolha um tema real e rode o ciclo: capturar, ancorar, pensar, conectar, repetir e registrar.","textPreview":"Escolha um tema real e rode o ciclo: capturar, ancorar, pensar, conectar, repetir e registrar.","textChars":94,"textLines":1,"bbox":[144,326,930,34]}
+{"kind":"textbox","id":"sh/c3ylc7u5","slide":14,"text":"O futuro nao e ter uma IA que sabe tudo. E ter uma IA conectada ao jeito como voce pensa, pesquisa, decide e cria.","textPreview":"O futuro nao e ter uma IA que sabe tudo. E ter uma IA conectada ao jeito como voce pensa, pesquisa, decide e cria.","textChars":114,"textLines":1,"bbox":[124,516,1030,82]}
+{"kind":"textbox","id":"sh/1kre1w7m","slide":14,"text":"14","textPreview":"14","textChars":2,"textLines":1,"bbox":[1164,648,44,24]}
+{"kind":"notes","id":"nt/tftqxl","slide":14,"text":""}

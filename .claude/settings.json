@@ -1,0 +1,6 @@
+{
+  "language": "portuguese",
+  "enabledPlugins": {
+    "watch@claude-video": true
+  }
+}
